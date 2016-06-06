@@ -1,0 +1,1 @@
+In order to work on this plugin, you must have (at minimum) the IntelliJ IDEA CE IDE downloaded. You should also have a valid version of PHPStorm downloaded so that you can reference the PHP library `jars`.
