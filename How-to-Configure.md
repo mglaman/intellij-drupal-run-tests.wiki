@@ -28,4 +28,4 @@ With Drupal Test Runner, a new run configuration is added to PhpStorm specifical
 ![Types and group](https://raw.githubusercontent.com/mglaman/intellij-drupal-run-tests/master/docs/Runner_Test_Group_And_Types.gif)
 
 * **Group** Specifies what type of tests to run. All, a test group, module, directory, or specific class.
-* **Test types** There are different test types. Ideally you would run Unit, Kernel, Functional and FunctionalJavascript tests using PHPUnit.
+* **Test types** There are different test types. Ideally you would run Unit, Kernel, Functional and FunctionalJavascript tests using PHPUnit. (Example https://gist.github.com/mglaman/f0cbe19a2fae4fb7f685c25606ab60ea)
