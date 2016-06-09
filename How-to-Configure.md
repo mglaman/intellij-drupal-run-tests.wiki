@@ -23,3 +23,9 @@ With Drupal Test Runner, a new run configuration is added to PhpStorm specifical
 * **Verbose output** Output detailed assertion messages in addition to the summary.
 * **Color output** Output text format results with color highlighting.
 * **Abort test on fail and keep database and files** Exit test execution immediately upon any failed assertion. Allows loading test environment database and halts any test environment cleanup.
+
+## Test groups and types
+![Types and group](https://raw.githubusercontent.com/mglaman/intellij-drupal-run-tests/master/docs/Runner_Test_Group_And_Types.gif)
+
+* **Group** Specifies what type of tests to run. All, a test group, module, directory, or specific class.
+* **Test types** There are different test types. Ideally you would run Unit, Kernel, Functional and FunctionalJavascript tests using PHPUnit.
