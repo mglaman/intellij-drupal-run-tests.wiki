@@ -13,3 +13,13 @@ With Drupal Test Runner, a new run configuration is added to PhpStorm specifical
 
 * **SQLite** Run tests using an SQLite database instead of MySQL or other
 * **SQLite path**  A pathname to use for the SQLite database of the test runner.
+
+## Configure test runner options
+
+![Available options](https://raw.githubusercontent.com/mglaman/intellij-drupal-run-tests/master/docs/Configure_Options.png)
+
+* **Concurrency** Run tests in parallel, up to # tests at a time.
+* **Repeat** Number of times to repeat the test.
+* **Verbose output** Output detailed assertion messages in addition to the summary.
+* **Color output** Output text format results with color highlighting.
+* **Abort test on fail and keep database and files** Exit test execution immediately upon any failed assertion. Allows loading test environment database and halts any test environment cleanup.
